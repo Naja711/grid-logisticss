@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRID LOGISTICS COMPANY (GLC) LTD | Reliable Cold Chain Logistics UK</title>
+    <meta name="description" content="Grid Logistics Company (GLC) Ltd provides high-end, reliable, and temperature-controlled logistics across the UK. Precision, speed, and excellence in cold chain management.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="sticky-hero">
+            <div class="video-container">
+                <!-- Canvas for Image Sequence Scrubbing -->
+                <canvas id="hero-canvas"></canvas>
+            </div>
+            <div class="hero-content container">
+                <div class="hero-btns reveal-up delay-2">
+                    <a href="#services" class="btn btn-primary">Our Services</a>
+                    <a href="#company-info" class="btn btn-outline">About Us</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+                <span>Scroll</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Info Section -->
+    <section id="company-info" class="company-info section-padding">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-text reveal-left">
+                    <h2 class="section-title">Strategic Operations</h2>
+                    <div class="info-item">
+                        <h3>Registered Office</h3>
+                        <p>Building 1 Chalfont Park, Chalfont St. Peter, <br>Gerrards Cross, England, SL9 0BG</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Warehouse Facility</h3>
+                        <p>Slough Trading Estate <br><strong>11 miles from Heathrow (LHR)</strong>, Cargo Terminal, Hounslow</p>
+                    </div>
+                    <p class="highlight">Prime proximity to Heathrow Airport ensures rapid dispatch and seamless international integration.</p>
+                </div>
+                <div class="info-visual reveal-right">
+                    <img src="assets/uk-map.png" alt="UK Logistics Hub" class="map-visual">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section-padding">
+        <div class="container">
+            <h2 class="section-title center reveal-up">Our Premium Services</h2>
+            
+            <!-- Service 1: Cross Docking -->
+            <div class="service-row reveal-up">
+                <div class="service-img video-wrapper">
+                    <video autoplay muted loop playsinline class="theme-video" src="assets/changing.mp4"></video>
+                </div>
+                <div class="service-content">
+                    <span class="service-number">01</span>
+                    <h3>Cross Docking</h3>
+                    <p>Seamless cross-docking from temperature-controlled transport to warehouse storage. We ensure your goods move with precision and without delay.</p>
+                </div>
+            </div>
+
+            <!-- Service 2: Chiller Storage -->
+            <div class="service-row reverse reveal-up">
+                <div class="service-img">
+                    <img src="assets/chiller-storage.png" alt="Chiller Storage">
+                </div>
+                <div class="service-content">
+                    <span class="service-number">02</span>
+                    <h3>Chiller Storage & Loading</h3>
+                    <p>Advanced temperature-controlled storage with rapid dispatch systems. Maintaining the integrity of your cold chain at every step.</p>
+                    <ul class="features">
+                        <li>Temperature controlled environments</li>
+                        <li>High capacity storage units</li>
+                        <li>Efficient rapid-dispatch operations</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Service 3: 3PL Delivery -->
+            <div class="service-row reveal-up">
+                <div class="service-img video-wrapper">
+                    <video autoplay muted loop playsinline class="theme-video" src="assets/grid4.mp4"></video>
+                </div>
+                <div class="service-content">
+                    <span class="service-number">03</span>
+                    <h3>3PL Delivery</h3>
+                    <p>Reliable last-mile delivery to shops, hotels, and cafes across London. Our urban delivery specialists understand the demands of the capital.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="contact-box reveal-up">
+                <div class="contact-header">
+                    <h2 class="section-title">Get in Touch</h2>
+                    <p>Contact our team for bespoke logistics solutions.</p>
+                </div>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" rows="5" placeholder="Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-width">Get in Touch</button>
+                    <div id="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo">
+                    <span class="brand-text">GRID LOGISTICS</span><span class="brand-subtext">COMPANY (GLC) LTD</span>
+                </div>
+                <p class="tagline">Delivering Reliability Across Every Mile</p>
+                <div class="footer-meta">
+                    &copy; 2026 Grid Logistics Company (GLC) LTD. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
